@@ -1,0 +1,17 @@
+\documentclass{article}
+\usepackage{amsmath}
+\title{GRA v3: Dynamic Regimes}
+\begin{document}
+\maketitle
+
+We extend GRA with dynamic regimes:
+\[
+x_{t+1} = f(x_t) + \epsilon_{mode}
+\]
+
+Modes:
+- static: \epsilon=0
+- cyclic: \epsilon=sin(t)
+- chaotic: \epsilon \sim N(0,1)
+
+\end{document}
